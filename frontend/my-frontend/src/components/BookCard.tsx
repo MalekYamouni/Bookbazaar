@@ -13,6 +13,7 @@ function BookCard({ books }: BookCardProps) {
                     <h2>{book.name}</h2>
                     <p>Autor: {book.author}</p>
                     <p>Preis: {(book.price / 100).toFixed(2)}€</p>
+                    <p>Test</p>
                 </ div>
             ))}
         </div>
